@@ -1,11 +1,13 @@
 # 香港五位 + 美国五位（2026-11-30，可转给中介）
 
-## 香港
-1. 香港理工大学 The Hong Kong Polytechnic University ｜ PhD, Department of Computing ｜ Liu Yan 刘燕
-2. 香港中文大学 The Chinese University of Hong Kong ｜ MPhil-PhD in Psychology ｜ Xiangbin Teng 滕相斌
-3. 香港理工大学 ｜ PhD, School of Design（设计学院博士；他列在设计学院博士导师名单里，同时在计算机系有教职页，能否从计算机系招生要问他）｜ Johan Hoorn
-4. 香港大学 The University of Hong Kong ｜ PhD, Faculty of Education（教育学院博士；他是教育学院副教授，实验室设在教育学院。中介表写的生物医学工程不对）｜ Guang Ouyang
-5. 香港中文大学 ｜ MPhil-PhD in Biomedical Engineering ｜ Raymond Kai-yu Tong 汤启宇
+## 香港（2026-11-30 晚按学位标签重排：我要工科 / 计算机 / 心理的学位）
+1. 香港理工大学 The Hong Kong Polytechnic University ｜ PhD, Department of Computing（计算机）｜ Liu Yan 刘燕
+2. 香港中文大学 The Chinese University of Hong Kong ｜ MPhil-PhD in Biomedical Engineering（工科）｜ Raymond Kai-yu Tong 汤启宇
+3. 香港城市大学 City University of Hong Kong ｜ PhD in Electrical Engineering（工科）｜ Rosa H. M. Chan
+4. 香港理工大学 ｜ PhD, Department of Biomedical Engineering（工科）｜ Xiaoling Hu
+5. 香港中文大学 ｜ MPhil-PhD in Psychology（心理学）｜ Xiangbin Teng 滕相斌
+- 备选（方向贴，学位标签不合）：理大 Johan Hoorn（设计学院博士，国内多归艺术学门类）；港大 Guang Ouyang（教育学院博士）。套磁时可问能否作副导师联合指导。
+- 香港"至少中一个"估计由约四成调为约三成五（换上的两位更看工科背景）。
 
 ## 美国
 6. University of Texas at Austin ｜ PhD in Electrical and Computer Engineering ｜ José del R. Millán

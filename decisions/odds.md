@@ -57,3 +57,4 @@
   - 香港五位：Teng 20–25%、Guang Ouyang 20%、Liu Yan 15–20%、Hoorn 10–15%、Tong 约 10%；至少中一个约四成（相关，不可相加）。暑期去其中一位组里两个月，该位可升至四五成。共同风险：港校助学金对本科成绩的门槛未问清 ⚠️。
   - 美国十位（GT 以上）：Yamagami 10%、Casey 10%、Overath 8–10%、Habibi 8%、Millán 5–8%、Argall 4%、Kao 3%、Bin He 3%、Erickson 2%、Huang 2%；至少中一个约 25–30%。
   - 香港五 + 美国十：约 50–55%；再加 GT 硕转博（约四成）：约 65%。计划只做到一半则大致减半。
+- 2026-11-30 晚：香港五位按学位标签重排（Liu Yan、Tong、Rosa Chan、Xiaoling Hu、Teng），"至少中一个"由约四成调为约三成五。

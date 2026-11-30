@@ -6,6 +6,8 @@
 
 > **2026-11-28：新一轮长名单见 `phd-longlist.md`（25 人）。我划完人后，本文件的"当前名单"据此重写。更正：港科广 Kefei Liu（动物侵入式电生理）、国大 Ye Wang（现做语音合成）、东大 Rekimoto（已退休）移出；Xiaojuan Ma、Hoffman、Knight 降为备选。**
 
+> **2026-11-30 晚：香港五位按学位标签重排**（我说专业方向很重要，不能比音乐科技还差）：Liu Yan（计算机）、Raymond Tong（生物医学工程）、Rosa Chan（电机工程）、Xiaoling Hu（生物医学工程）、Teng（心理学）。Hoorn（设计学院，国内多归艺术学门类）、Guang Ouyang（教育学院）降为备选，可问联合指导。详见 drafts/2026-11-30-shortlist-hk5-us5.md。
+
 ## 美国十人名单（2026-11-30；标准同香港，门槛：学校综合或工科实力不低于 GT）
 排名为我记忆中的 US News 大致位置，未核实 ⚠️：MIT 2、Duke 约 6、Northwestern 约 9、Columbia 约 13、Dartmouth 约 15、UCLA 约 15、Rice 约 18、CMU 约 21、USC 约 27、UT Austin 约 30、GT 约 33。
 核实依据搜索摘要；无人写明招 2028 年的学生。**这个门槛以上，对我现在的成绩单几乎都是冲刺。**
