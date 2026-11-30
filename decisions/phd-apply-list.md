@@ -6,6 +6,15 @@
 
 > **2026-11-28：新一轮长名单见 `phd-longlist.md`（25 人）。我划完人后，本文件的"当前名单"据此重写。更正：港科广 Kefei Liu（动物侵入式电生理）、国大 Ye Wang（现做语音合成）、东大 Rekimoto（已退休）移出；Xiaojuan Ma、Hoffman、Knight 降为备选。**
 
+## 香港已定 4 人（2026-11-30，我定的）
+1. **港大 Guang Ouyang**：脑电信号解码、深度学习。教育学院（中介表误写为生物医学工程，学位归属待向港大确认）。主页 https://web.edu.hku.hk/faculty-academics/ouyangg
+2. **港中大 Raymond Tong**：康复机器人、脑机接口；2025 TNSRE 运动想象脑电论文。生物医学工程博士。主页 https://www.bme.cuhk.edu.hk/kytong/Profile.html
+3. **城大 Rosa Chan**：脑机接口、生物信号处理；2025 跨被试运动想象解码、2026 耳内脑电。电机工程博士。主页 https://scholars.cityu.edu.hk/en/persons/rosachan/
+4. **理大 Liu Yan（刘燕）**：计算机音乐、情感计算、脑电；启事称招博士生。计算机类博士。主页 https://web.comp.polyu.edu.hk/csyliu/ 。**近期论文与招生年份待核 ⚠️**
+- 来源：前三位 = 中介首轮 10 人里留下的（见 conversations/2026-11-30-agency-first-10.md），也在我的长名单里；第四位 = Claude 11-30 检索。四人分属四所学校，套磁互不冲突。
+- 共同待办：各校普通助学金对本科成绩的门槛（港大写"二等一级荣誉或同等"）⚠️ 要问。
+- 香港其余人选（Teng、Yong Hu、Xiaoling Hu、Xiaomin Ouyang、澳大 Feng Wan、南科大 Mingming Zhang 等）留在 phd-longlist.md，未定。
+
 ## 〇、当前名单：14 个（2026-11-26，以此为准；下面各节是之前的大名单，留作备选）
 定位见 profile.md 2026-11-26 两条。两张网，同一个人。把握是我的估计；关系阶段全部为 0（GT 除外）。
 
