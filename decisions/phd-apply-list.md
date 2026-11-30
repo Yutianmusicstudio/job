@@ -6,6 +6,28 @@
 
 > **2026-11-28：新一轮长名单见 `phd-longlist.md`（25 人）。我划完人后，本文件的"当前名单"据此重写。更正：港科广 Kefei Liu（动物侵入式电生理）、国大 Ye Wang（现做语音合成）、东大 Rekimoto（已退休）移出；Xiaojuan Ma、Hoffman、Knight 降为备选。**
 
+## 美国十人名单（2026-11-30；标准同香港，门槛：学校综合或工科实力不低于 GT）
+排名为我记忆中的 US News 大致位置，未核实 ⚠️：MIT 2、Duke 约 6、Northwestern 约 9、Columbia 约 13、Dartmouth 约 15、UCLA 约 15、Rice 约 18、CMU 约 21、USC 约 27、UT Austin 约 30、GT 约 33。
+核实依据搜索摘要；无人写明招 2028 年的学生。**这个门槛以上，对我现在的成绩单几乎都是冲刺。**
+
+| # | 导师 | 学校 / 系 | 做什么 | 学位 | 已核实 | 和我的接点 | 够得着 |
+|---|---|---|---|---|---|---|---|
+| 1 | **José del R. Millán** | UT Austin 电机与计算机工程 | 非侵入脑机接口 + 机器人 | ECE | PNAS Nexus 2024、PNAS 2025；在带博士 ✅ | 肌电 + 脑电机械臂 | 中低 |
+| 2 | **Jonathan Kao** | UCLA 电机与计算机工程 | 脑电脑机接口 + AI 副驾驶（共享自主）控制光标和机械臂 | ECE | Nature Machine Intelligence 2025 ✅ | "音乐模型当预判"的想法就是共享自主 | 低 |
+| 3 | **Brenna Argall** | Northwestern 机械 / 计算机 / 康复医学 | 辅助机器人；用吹吸管、头控等低带宽接口时的共享自主 | ME 或 CS | RSS 2026 轮椅共享控制 ✅ | 帮残疾人演奏的接口：信号少，靠系统补 | 低 |
+| 4 | **Momona Yamagami** | Rice 电机与计算机工程 | 肌电等生物信号的个性化人机接口、无障碍 | ECE | arXiv 2409.08402；实验室在扩张 ✅ | 肌电接口；无障碍 | 中 |
+| 5 | **Tobias Overath** | Duke 心理与神经科学 | 自然音乐的脑电编码（mTRF）| 心理与神经科学 | 2021 Frontiers 论文**用的就是 OpenMIIR 数据集** ✅；2025 年论文未找到 ⚠️ | 同一个数据集，我的验证论文直接相关 | 中低 |
+| 6 | Bin He | CMU 生物医学工程 | 非侵入脑电控制机械手，到手指级 | BME | Nature Communications 2025；页面称暂无现成职位 ✅ | 机械臂；手指级控制 | 低 |
+| 7 | Zackory Erickson | CMU 机器人研究所 | 高密度肌电袖套控制辅助移动机械臂 | Robotics | arXiv 2602.02773（2026）✅ | 肌电控制机械臂 | 低 |
+| 8 | Assal Habibi | USC 心理系（Brain & Music Lab）| 音乐训练与大脑；脑电 + MRI | 心理学 | 实验室与在读博士生 ✅；2025 年有音乐情绪 + AI 的研究 | 音乐 × 脑电；钢琴背景 | 中低 |
+| 9 | Michael Casey | Dartmouth 计算机系（兼音乐）| 听到与想象音乐的脑解码（fMRI 为主）| CS | 2023 论文；近年解码产出少 ⚠️ | 想象音乐解码 | 中 |
+| 10 | Anna Huang | MIT EECS + 音乐 | 人与 AI 实时合奏；AI 音乐与人作音乐的情感共鸣 | EECS（音乐科技与计算项目）| CHI EA 2025、ISMIR 2025 ✅ | 观众对机器演奏的反应 | 低 |
+
+- 最契合的五位：Millán、Kao、Argall、Yamagami、Overath。
+- 替补：Columbia 的 Paul Sajda（BME 系主任，非侵入脑电与实时脑机接口；近两年论文未找到）、MIT 媒体实验室 Pattie Maes、CMU 的 Donahue、Cornell 的 Hoffman；中介给的 Brown 的 Song、Michigan 的 Brewer。
+- **门槛以下但最够得着的（按我定的底线不入表，建议留两个当垫底）**：休斯敦 Contreras-Vidal（三项工作都接得上）、科罗拉多 Grace Leslie（脑电 + 音乐接口）、罗得岛 Abiri（肌电 + 脑电机器人同题）、罗切斯特 Lalor。
+- GT 硕转博不在表内，它是底线本身。
+
 ## 香港最契合的五位（2026-11-30，从十人里选）
 1. **理大 Liu Yan**（计算机系）：AI 音乐 + 脑电。和我已有材料重合最多（观众脑电、验证论文、TISMIR 稿、语音实习、音乐治疗）。
 2. **港中大 Xiangbin Teng**（心理系）：音乐的脑电，节奏与感觉运动。最够得着；钢琴背景是加分。
