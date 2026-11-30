@@ -166,3 +166,15 @@
   | 伯明翰 | Maria Witek | 律动感、耳内脑电 | 音乐 | [实验室](https://more.bham.ac.uk/witeklab)、[伯明翰–CSC](https://birmingham.ac.uk/study/scholarships-funding/china-scholarship-council-university-of-birmingham-phd-scholarships) |
   QMUL 我硕士拿过录取（原本要去），门槛对得上；Pearce 是工科学位 + 音乐认知 + 脑电。
 - 名单变为 14 + 2 = 16；公派线共 3 个（Di Liberto、Pearce、Witek）。
+
+### 2026-11-30 核实：理大 Liu Yan（刘燕）
+- 身份：理大计算机系（Department of Computing）副教授；主页称其带 Artificial Intelligence and Robotics Group，任 Cognitive Computing Lab 主任。方向三块：AI 用于音乐、AI 用于脑电、AI 用于医疗 ✅（搜索摘要，未打开原页）。
+- 近期论文：
+  - Hu, **Liu**, Chen, Yu, "CompLex: Music Theory Lexicon Constructed by Autonomous Agents for Automatic Music Generation", IJCAI 2025 ✅
+  - Hu, Liu 等, "Who Decides How Knowing Becomes Doing? Redistributing Authority in Human–AI Music Co-Creation", arXiv 2509.10331（180 名音乐从业者的交互研究 + 访谈；发表处未核）✅
+  - "SEmotion: Knowledge-Guided Sigmoid-Constrained Network for EEG-Based Emotion Recognition", IEEE Trans. Computational Social Systems 2026 ⚠️（作者归属仅据摘要）
+  - 较早："GANSER"（脑电情绪识别的数据增强，IEEE Trans. Affective Computing 2022）✅；治疗性音乐风格迁移减轻焦虑（ACM Multimedia 2020）✅；算法作曲（IEEE Trans. Multimedia 2023）✅。其组的博士论文用脑电评估机器作曲与听众情绪 ✅
+- 招生：个人主页曾挂三个方向的博士名额（医疗语音交互系统、计算机音乐、脑电分析），截止 2025-10-31，已过；联系邮箱 yan.liu@polyu.edu.hk。说明她常规招博士，2028 年是否招要发信问。理大计算机系另有研究助理岗（如 MusicGPT 交互式音乐创作项目，是否属她的组未核 ⚠️）。
+- 和我的接点（五处）：脑电评估听众对机器作曲的情绪 ↔ Shimon 观众脑电；脑电情绪识别 ↔ 我的验证论文；人与 AI 音乐共创 ↔ TISMIR 稿；医疗语音交互 ↔ 中科慧灵语音测试实习；治疗性音乐 ↔ 本科音乐治疗项目。
+- 不对口的地方：音乐一侧以生成模型为主（接近我不想做的音频算法）；脑电一侧是情绪识别，不是控制接口；未见肌电和机器人控制的工作。计算机系看计算机背景与成绩。
+- 判断：够得着"中"；学位是计算机类、在港四大内、五处接点，是香港四人里和我已有材料重合最多的一位。
