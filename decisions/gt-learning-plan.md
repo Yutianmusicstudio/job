@@ -522,3 +522,13 @@ GT **没有**研究生级 BCI / EEG 课；唯一 EEG 课是本科 NEUR 3832 EEG 
 - 待加：CS 7641 A（CRN 23368，周二四 12:30 ⚠️ 时间以 OSCAR 为准）——开学第一天专业限制解除后加。周二四上午与中午全空，不冲突。
 - 备选：PSYC 6018 A（周一三，钟点未知）——周一三已被 6202 / 6203 / 7100 占三段，冲突对象可能是三者任一，只有撞 7100 才有 override 的余地。
 - 日期：开学 **2027-01-11**（registrar 暂定校历 ✅）；Phase I 截止 12-18 23:59；Phase II 截止按往年是开学第一周周五 16:00 → 估 2027-01-15 ⚠️。
+
+## 12-01 五块底子：课还是自学（基于已有记录，未新检索）
+| 方向 | GT 课（研究生能计学分的）| 自学（免费）| 时间 |
+|---|---|---|---|
+| 线性代数 | 无合适的：本科 MATH 155x 研究生不计学分；ECE / CS / ISYE 7750 机器学习数学基础太理论 | 3Blue1Brown《线性代数的本质》→ Deisenroth《Mathematics for Machine Learning》第 2–4 章；查漏用 MIT 18.06（Strang）| **寒假**（7641 前）|
+| 概率统计 | PSYC 6019 心理数据统计分析 I（Fall 2026 开过 ✅）；ISYE 6414 回归（先修线代 + 概率）| Harvard Stat 110（Blitzstein）前半；MML 第 6 章 | 寒假打底；2027 秋 / 2028 春若有空位选 PSYC 6019 |
+| 独立写 Python | 没有研究生课；**7641 的作业就是**（Python）| 不靠 AI 补全手写：重写 OpenMIIR 预处理一段、7641 作业自己写完再查 | 春季随 7641 |
+| 信号处理 | **MUSI 6202**（春季已注册）→ MUSI 6201（2027 秋）| Downey《Think DSP》；EEG 专用：Mike X Cohen《Analyzing Neural Time Series Data》| 春季 |
+| 神经科学 | MUSI 6001（春季已注册）→ PSYC 6090（2027 秋，开课待核 ⚠️）| Luck《An Introduction to the Event-Related Potential Technique》；Cohen 同上；MNE 官方教程；Neuromatch Academy 计算神经科学（线上暑期课，2027 日期与申请时间待查 ⚠️，人在国内可上）| 春季 + 暑期 |
+- 结论：五块里只有"概率统计"还值得再占一个课位（PSYC 6019，替换或并列 PSYC 6018 待定）；其余要么春季已覆盖，要么靠自学。寒假三周只做两件：线代 + 概率，目的是 7641 的数学自测。
