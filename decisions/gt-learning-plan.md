@@ -532,3 +532,11 @@ GT **没有**研究生级 BCI / EEG 课；唯一 EEG 课是本科 NEUR 3832 EEG 
 | 信号处理 | **MUSI 6202**（春季已注册）→ MUSI 6201（2027 秋）| Downey《Think DSP》；EEG 专用：Mike X Cohen《Analyzing Neural Time Series Data》| 春季 |
 | 神经科学 | MUSI 6001（春季已注册）→ PSYC 6090（2027 秋，开课待核 ⚠️）| Luck《An Introduction to the Event-Related Potential Technique》；Cohen 同上；MNE 官方教程；Neuromatch Academy 计算神经科学（线上暑期课，2027 日期与申请时间待查 ⚠️，人在国内可上）| 春季 + 暑期 |
 - 结论：五块里只有"概率统计"还值得再占一个课位（PSYC 6019，替换或并列 PSYC 6018 待定）；其余要么春季已覆盖，要么靠自学。寒假三周只做两件：线代 + 概率，目的是 7641 的数学自测。
+- 12-01 ISYE 6414 Statistical Modeling and Regression Analysis，2027 春 OSCAR（我的截图）：
+  | 分节 | CRN | 老师 | 时间 / 形式 | 座位 | 对我 |
+  |---|---|---|---|---|---|
+  | B | 29567 | Tokol-Goldsman | 周一三 09:30–10:45，线下 | 余 7 / 50 | **与 6202 冲突** |
+  | MSA | 28821 | 同上 | 同上 | 满（分析学硕士专用）| 不可选 |
+  | O01 / OAN | 35939 / 25240 | Serban | 线上 | 有座 | **Online 校区**，亚特兰大校区学生不能选（CoC 页原文："不要选 O 开头的分节"）|
+  | Q | 23316 | Serban | Video | 余 13 / 20 | 校区归属未核 ⚠️ |
+  - 判断：春季不选（时间冲突 + 春季只留 7641 一个加课位）。它是"概率统计"这块的候选之一，与 PSYC 6019 / 6018 争论文轨唯一的系外课位；被试内设计、重复测量更贴 PSYC 的统计课，6414 更通用、偏工业数据分析。
