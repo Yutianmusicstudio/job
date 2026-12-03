@@ -84,3 +84,6 @@ NC 的解释；术语表；主文种子与小数下沉；Table 3 / 5 加一句"�
 
 ## 2026-11-27 状态（来源：我填的中介 CV 采集表）
 - 已转投 Royal Society Open Science，状态：编辑审查中。作者顺序不变（Yutian Wang 一作，Keling Wang，Ruiting Chen 通讯）。通讯作者与 APC 最终怎么定的，待我补一句。
+
+## 2026-12-03：备选期刊（中介会上提到）
+中介说 Frontiers、SAGE、Scientific Reports 是"水刊"、容易发。记为备选：若 Royal Society Open Science 拒稿，再考虑 Frontiers in Neuroscience / Human Neuroscience、Scientific Reports、*Music & Science*（SAGE）。在 RSOS 有结论前不另投。版面费未核实 ⚠️。
