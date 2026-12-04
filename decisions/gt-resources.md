@@ -77,3 +77,11 @@ PACE Phoenix 导师申请 ✅；SGA 差旅 ✅；CommLab ✅；ARCHE 跨校 ✅�
 - 含义：在美国，国际生的钱基本只能来自 GRA / GTA，不是 fellowship；博士申请线的奖学金看 HKPFS、CSC 与欧洲岗位制。以后同类群发先看"citizenship"一行再读。
 - 2026-11-16 ARCHE 补充：GT 端要求本学期在 GT ≥3 计费学分、每学期单独申请；ARCHE 课按转学分处理、不计 GT GPA ✅；Emory 每学期 ≤2 门、累计 ≤18 学时、暑期不开放 ✅。2027 春截止 11-15 已过，未用。结论：没有锁定具体课就不用。
 - 2026-11-28 RA：OSCAR 8998 截图显示 Weinberg 分节 6 座已注册 1、Claire 2、von Coler 2、Smith 2、Albert 1、Freeman / Lerch 0。空座不代表有经费。决定去问 Gil（我担心被拒）；谈话要点与约时间邮件见 drafts/2026-11-28-ask-gil-ra.md。备线：Claire（Neuroarts 经费，组里已有 2 个 RA）、TA（8997）。
+
+## 12-04 MATLAB（香港神经线三组的主力语言，见 gt-learning-plan 12-04 核查）
+- **软件免费** ✅：GT 有 MathWorks 全校授权（Total Academic Headcount），学生可在自己的每台电脑装单机版；入口 matlab.gatech.edu → MathWorks 的 GT 门户，用 GT 账号登录。安装问题找 support@oit.gatech.edu。
+- **官方在线课**：MATLAB Onramp（免费，约 2 小时）；GT 授权附带 MathWorks 在线培训套件（MathWorks 案例页 ✅，具体课目以门户为准 ⚠️）。
+- **脑电专用**：FieldTrip 官网教程（Teng 组用）、EEGLAB 教程（Wong、Zhang 组用），都带示例数据。
+- **书**：Mike X Cohen《Analyzing Neural Time Series Data》，书里代码是 MATLAB，学脑电分析和 MATLAB 一举两得（已在信号处理自学清单里）。
+- 排期：Onramp 随时（2 小时）；Cohen 书春季配 6202；FieldTrip / EEGLAB 教程放 2027 暑假，在联系 Teng 之前。寒假不加（已排线代、统计入门、Python）。
+- 练法：拿 OpenMIIR 的 Python（MNE）流程挑一步（滤波 → 分段 → ERP），用 FieldTrip 重做一遍对结果。目标是能读懂别人的 MATLAB 代码，不是换主力语言。
