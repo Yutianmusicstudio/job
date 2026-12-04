@@ -644,3 +644,9 @@ GT **没有**研究生级 BCI / EEG 课；唯一 EEG 课是本科 NEUR 3832 EEG 
   - 报错：① "CRN 27870 Section is a duplicate of an existing registration"（两次）→ 讲课节被加进 Summary 两遍；② "Linked course required (Supervised Laboratory)" → 讲课提交时实验课没一起提交（实验课仍是 Pending）。**没有先修错误** ✅。
   - 修法：两行 PSYC 的 Action 选 Remove → Submit 清空；再到 "Enter CRNs" 一次填 27870 + 27877 → Add to Summary → 只 Submit 一次。
   - 成功后：12 + 5 = 17；开学第一天加 7641 → 20；Claire 独立研究最多 1 学分。
+- 12-04 PSYC 6020 内容（没搜到它自己的 syllabus，以下按可靠程度分）：
+  - ✅ catalog：推断统计入门，**重点是一般线性模型**，用在心理学研究上；5 学分。
+  - ✅ 旁证：GT 多层模型课（PSYC 7304）要求先有"扎实的多元回归（如 PSYC 2020 / 6020）"→ 6020 一定讲多元回归。
+  - ✅ 前一门 PSYC 6019（Helmer 合教）：描述统计、假设检验、实验设计、贝叶斯入门，用 R → 6020 默认这些已会，大概率也用 R ⚠️。
+  - 按同类课惯例推断 ⚠️：t 检验、单因素 / 多因素方差分析、交互作用、相关与简单 / 多元回归、可能有重复测量方差分析。
+  - 寒假预习：R 入门 + 描述统计 + 分布 + 假设检验 + t 检验（Navarro《Learning Statistics with R》对应章节）。开学前可邮件 Helmer 要 syllabus、问没修 6019 要补什么。
