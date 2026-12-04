@@ -638,3 +638,9 @@ GT **没有**研究生级 BCI / EEG 课；唯一 EEG 课是本科 NEUR 3832 EEG 
   - 风险：有字母成绩；它是统计 II，没修 6019 → 寒假自学统计入门（Navarro《Learning Statistics with R》前半 + Stat 110 前半）。
   - 若 Erin 批它算一般选修：论文轨 9 = 7641 + 7643 + 6020，2027 秋的统计课位就空出来，改给 PSYC 6690 NeuroAI。
 - 下一步：① 点讲课节看上课时间，避开 周一三 09:30–12:15、周一三 14:00、周二四 12:30–15:15；② Add All → Submit；③ 报先修错误就邮件授课老师要 permit（GTID + CRN + "音乐科技硕士，自学过统计入门"）。
+- 12-04 PSYC 6020 试加（我的截图）：
+  - 讲课 A 节 **CRN 27870，5 学分** ✅；实验课 A01 CRN 27877，0 学分。老师 **Jessica Helmer（主讲）、Eunbee Kim** ✅。
+  - 讲课时间：课表里是**周二四，从 15:30 左右到 17:00 以后**（结束时间被截断 ⚠️）→ 不撞 6001（周二四 14:00–15:15）、7641（周二四 12:30）✅。周二四下午 12:30 起连上三门。
+  - 报错：① "CRN 27870 Section is a duplicate of an existing registration"（两次）→ 讲课节被加进 Summary 两遍；② "Linked course required (Supervised Laboratory)" → 讲课提交时实验课没一起提交（实验课仍是 Pending）。**没有先修错误** ✅。
+  - 修法：两行 PSYC 的 Action 选 Remove → Submit 清空；再到 "Enter CRNs" 一次填 27870 + 27877 → Add to Summary → 只 Submit 一次。
+  - 成功后：12 + 5 = 17；开学第一天加 7641 → 20；Claire 独立研究最多 1 学分。
