@@ -664,3 +664,13 @@ GT **没有**研究生级 BCI / EEG 课；唯一 EEG 课是本科 NEUR 3832 EEG 
   - Python 对应工具：statsmodels（公式写法 `y ~ a * b` 与 R 一样，回归 / 方差分析）、pingouin（t 检验、重复测量方差分析）、混合模型用 statsmodels MixedLM 或 pymer4（在 Python 里调 lme4）。
   - 寒假预习改用 Poldrack《Statistical Thinking for the 21st Century》（6019 的指定读物 ✅，有 Python 配套 ⚠️），替代 Navarro 的 R 书。
   - 不因为 R 退 6020：课的价值是一般线性模型的概念，语言只是工具。
+- 12-04 **核查更正**：上面"香港神经线实验室大概率用 R"**说错了**。读 8 篇近年论文的方法部分（PubMed / PMC 全文，2–4 篇 / 组）：
+  | 组 | EEG / MEG 处理 | 统计 | 依据（DOI）|
+  |---|---|---|---|
+  | Teng（港中大心理）| **MATLAB + FieldTrip**（加 mTRF、wavelet、LIBLINEAR）✅ | Teng 当通讯作者那篇：**SPSS** 重复测量方差分析 + FieldTrip 聚类检验 ✅；R（lme4）只出现在马普所主导的那篇 | 10.1523/ENEURO.0300-25.2026（自定义 MATLAB 代码放 OSF）；10.7554/eLife.99383；10.1371/journal.pbio.3003456（MATLAB + SPSS）；10.1111/ejn.70481（R 来自马普所合作方）|
+  | Patrick Wong（港中大语言学 / 脑与心智研究所）| **MATLAB**（EEGLAB、ERPLAB、信号处理工具箱）✅ | **MATLAB**（fitlm 做 ANCOVA、混合模型）✅ | 10.1016/j.dcn.2023.101259；10.1162/nol_a_00049 |
+  | Caicai Zhang（理大 NLML）| BESA（2019）；**EEGLAB / MATLAB**（2021）✅ | **R**：lme4、emmeans、afex ✅ | 10.1016/j.nicl.2019.101814；10.3389/fpsyg.2021.663166 |
+  - Python 只出现一次：Teng 的 eLife 论文用 PyTorch 训练循环神经网络（建模，不是数据处理）。
+  - 没读到的：Teng 2024 J Neurosci、Chang/Teng 2025 J Neurosci、Feng/Wong 2026 J Neurosci（PMC 不给全文）。
+  - 结论：这几个组的**主力是 MATLAB**，不是 R，也不是 Python。只有 Zhang 组统计用 R。
+  - 对我：自己的研究继续用 Python（MNE）✅ 不变；**要能读懂 MATLAB + FieldTrip / EEGLAB 代码**（进 Teng、Wong 组会用到），读得懂即可，不必转主力。GT 学生免费有 MATLAB 授权 ⚠️（未核）。R 只在 6020 作业和 Zhang 组用得上，不必专门学。
