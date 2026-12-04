@@ -674,3 +674,12 @@ GT **没有**研究生级 BCI / EEG 课；唯一 EEG 课是本科 NEUR 3832 EEG 
   - 没读到的：Teng 2024 J Neurosci、Chang/Teng 2025 J Neurosci、Feng/Wong 2026 J Neurosci（PMC 不给全文）。
   - 结论：这几个组的**主力是 MATLAB**，不是 R，也不是 Python。只有 Zhang 组统计用 R。
   - 对我：自己的研究继续用 Python（MNE）✅ 不变；**要能读懂 MATLAB + FieldTrip / EEGLAB 代码**（进 Teng、Wong 组会用到），读得懂即可，不必转主力。GT 学生免费有 MATLAB 授权 ⚠️（未核）。R 只在 6020 作业和 Zhang 组用得上，不必专门学。
+
+## 12-04 脑电课：GT 没有能选的，课外补
+- GT：研究生级没有 EEG / BCI 课（11-06 全校扫描 ✅）；唯一一门是本科 **NEUR 3832 EEG Lab**（Eric Schumacher，秋季，Fall 2026 CRN 94289）→ 本科课我选不了（12-04 实测）。
+  - 能做的：春季约见 Schumacher，问能否 2027 秋**不注册旁听**几次实验课或去他实验室看。2027 秋是申请季，只挑几次去。
+- 课外（免费 / 便宜，按优先级）：
+  1. 已在清单：Cohen《Analyzing Neural Time Series Data》（MATLAB）、Luck《An Introduction to the Event-Related Potential Technique》、MNE-Python 官方教程。Cohen 另有付费网课 ⚠️（未核）。
+  2. 实操：OpenMIIR、Shimon 观众 EEG、自组 EMG + EEG 设备——比任何课都管用。
+  3. 工作坊（2027 日期都未公布 ⚠️，2027 春再查）：EEGLAB 工作坊（每年办，地点轮换；2025 在法国 Aspet 和圣地亚哥 ✅）；Brain Products "Foundations of EEG"（设备商办，2026 有 ✅）；台湾认知神经科学暑期学校（2026 含高级脑电分析工作坊，8-26 至 28 ✅）；城大脑研究集群工作坊（Teng 2022 讲过时频分析）。
+  4. 国内付费脑电培训班：质量参差，暑假在国内若便宜可去一个，只当认识人。
