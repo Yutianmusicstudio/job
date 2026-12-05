@@ -1,4 +1,4 @@
-# 问 PSYC 8805 B 的 syllabus（发 Woon Ju Park，GT 邮箱）
+# ~~问 PSYC 8805 B 的 syllabus~~（12-05 作废：不修 8805，改自读）（发 Woon Ju Park，GT 邮箱）
 > 12-05 起草。目的：① 确认讲什么、怎么评分、外系硕士生合不合适；② 顺带让她知道我做听觉 / 音乐 EEG（她的方向含听觉加工与脑可塑性 ✅）。注册不依赖回信，8805 B 无限制，可先注册再问。
 
 To: woonju@gatech.edu
