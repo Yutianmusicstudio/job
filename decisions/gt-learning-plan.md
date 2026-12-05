@@ -803,3 +803,7 @@ GT **没有**研究生级 BCI / EEG 课；唯一 EEG 课是本科 NEUR 3832 EEG 
     3. 香港目标组都在心理 / 语言学系，面试会追问设计（为什么这个控制条件、顺序怎么平衡），这是他们的研究生底子。
   - 没意思的可能：概念课，读教材 + 考试为主的话，自学《Experimental and Quasi-Experimental Designs》（Shadish, Cook & Campbell 2002）也能拿到 ⚠️。
   - 草稿：drafts/2026-12-05-email-thomas-psyc6018.md，问有没有"写自己研究方案"的作业、外系没修 6019 能不能上。有 → 修；没有 → 自学。
+- 12-05 我定：**PSYC 6018 不修**（"没啥用，也是助教来的"）。两封草稿作废：给 Erin 的 time-conflict override、问 Thomas 要 syllabus。
+  - **春季 v6 最终 = 6001 · 6202 · 6203 · 7100 GW（已注册 12）+ CS 7641（01-11 加）= 15**。7641 抢不到 → ECE 6254 A 替补；两门都进不去 → 停在 12，仍是全日制。
+  - 课外：寒假数学自习课（projects/math-self-study.md）+ 春季周五神经自读（projects/neuro-reading.md）。
+  - 11-16 的"7641 进不去换 PSYC 6018"作废。
