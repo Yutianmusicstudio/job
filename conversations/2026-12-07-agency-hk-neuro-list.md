@@ -25,3 +25,10 @@
 
 ## 待我定
 - 陈世雄是否进备选；是否把这份反馈发给中介。
+
+## 同日补：按中介格式做了我们自己的香港八位表
+- 我问：香港八位是哪八位，能否照中介的表做一份；Liu Yan 特别匹配却不在中介表里。
+- 产出：`drafts/2026-12-07-香港八位导师-汪雨田.xlsx`（15 列，比中介多三列：匹配点、2028 是否招生、经费来源；另有"备选"页：港中深陈世雄、港科广 Hai-Ning Liang）。
+- 八位：Liu Yan（理大计算机）、Raymond Tong（港中大生物医学工程）、Rosa Chan（城大电机）、Xiaoling Hu（理大生物医学工程及体育科技）、Xiangbin Teng（港中大心理）、Johan Hoorn（理大设计）、Guang Ouyang（港大教育）、Tristan Braud（科大计算机 / 综合系统与设计）。
+- 新核实的论文：Tong 2025 TNSRE（低维流形，运动想象脑机接口中风康复）；Teng 2025 PLOS Biology（眨眼与音乐节拍同步）；Ouyang 2025 PNAS（P300-CE）；Liu Yan 合著 arXiv 2509.10331 全名。
+- 没核实、表里已标 ⚠️：Rosa Chan 近两年论文标题；Liu Yan 与 Teng 的职称；城大、港大的 QS 与助学金金额；多数导师邮箱（未填，不猜）。
