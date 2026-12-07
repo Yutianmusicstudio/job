@@ -238,3 +238,6 @@
 
 ## 2026-12-02 补：港科大（广州）核查
 详见 `sweeps/2026-12-02-hkust-gz.md`。港科广没有音乐 + 脑电 / 肌电正对口的组。备选加三人：科大本部 Tristan Braud（学生博士论文做表面肌电接口和假肢手，2026-01 答辩；更正 11-30 "肌电未能证实"的筛除）、港科广 Hai-Ning Liang（XR、眼动、脑电解码偏好；CMA 学位）、港科广 Mingming Fan（辅助技术人机交互；CMA + 物联网双聘）。香港七人主名单不变。
+
+## 2026-12-07 补：中介第二份表（香港-神经工程脑机接口）
+详见 `conversations/2026-12-07-agency-hk-neuro-list.md`。六人里：Xiaoling Hu 已在名单；**新增备选 港中大（深圳）Shixiong Chen**（脑电肌电可穿戴、脑电听觉注意解码、肌电估计手指关节角；生物医学工程博士；在深圳）；科大 Yiwen Wang 存疑（植入式为主）；Liao Wei-Hsin、Yajing Shen、Lei Sun 不合适。更名：理大 BME 自 2026-10-01 起为 Department of Biomedical Engineering and Sports Technology，Xiaoling Hu 一条的学位名照此改。
