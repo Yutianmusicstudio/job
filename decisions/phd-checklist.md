@@ -79,3 +79,13 @@
 - **Claire 侧（科学）**：钢琴家想象弹琴时的肌电与脑电信号——有没有、何时出现、多可靠（用 OpenMIIR 稿的验证方法）。即原三个点子里的 B，A 并入其方法部分；用 2027 春 8903 独立研究做。
 - 合起来 = 一个需要两位导师的博士题目（GT 硕转博共同指导）；春季目标：一个原型 + 一篇测量论文。
 - 见 Claire 时三个点子都带，先讲 B；若她有更急需的事，先接她的。事先让 Weinberg 知情。
+
+## 九、投稿目标（2026-12-15 我定的）
+- 我定：以后的论文主投 Scientific Reports、PLOS ONE、SAGE 旗下期刊、Frontiers 系列（Frontiers 还没投过）。
+- Claude 补充（建议，未定）：
+  1. SAGE 是出版社，要落到具体刊：Music & Science（开放获取）、Psychology of Music、Musicae Scientiae。
+  2. Frontiers 要选对刊和栏目：Frontiers in Neuroscience（神经假体栏目）、Frontiers in Human Neuroscience、Frontiers in Neurorobotics、Frontiers in Psychology（表演科学栏目）。投前查是否在中科院预警名单 ⚠️。
+  3. 版面费每篇约两三千美元（未核实 ⚠️）；问 GT 图书馆是否有出版社开放获取协议可减免。
+  4. 工科导师看会议：加一条会议线，肌电 / 脑电工程投 IEEE EMBC（每年，通常春季截稿 ⚠️）。
+  5. 一稿一投：OpenMIIR 在 RSOS 有结论前不动；实验室那篇的去向问 Weinberg。
+- 稿件对应（草案）：OpenMIIR 若被 RSOS 拒 → Scientific Reports 或 Frontiers in Neuroscience；肌电握力 → EMBC 短文，完整版投 Frontiers in Neurorobotics 或 Scientific Reports；音乐想象 / 表演相关的心理学研究 → Music & Science。
