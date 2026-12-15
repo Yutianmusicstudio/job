@@ -95,3 +95,4 @@
 - 2026-12-15 补三：我说五篇用的是不同数据集，都是在别人已发表论文的数据上做二次分析，例如小提琴、钢琴外骨骼。切片发表的顾虑解除。
   - 钢琴外骨骼那份数据应是 Furuya 等，*Surmounting the ceiling effect of motor expertise by novel sensory experience with a hand exoskeleton*，Science Robotics 2025（索尼计算机科学实验室 / NeuroPiano），数据在 Dryad（doi:10.5061/dryad.70rxwdc6h：击键数据、手指运动学张量分解，MATLAB 脚本）✅。是否就是我用的那份，待我确认。
   - Claude 建议：(1) 每份数据核对许可（Dryad 一般为 CC0 ⚠️；"索取可得"的要书面许可）；(2) 论文里写明原研究的伦理批件，并问 GT IRB 是否需要"非人类受试者研究"认定 ⚠️；(3) 投稿前给原作者写信，说明问题、请其指正——防撞车、可能变成合作者或人脉；(4) 五篇都是二次分析，导师会问"你自己采过数据吗"，答案靠 Shimon 观众脑电和肌电项目，二者优先级不能被挤掉；(5) 钢琴外骨骼一篇最能连接音乐、运动控制和机器人（Weinberg 的 Skywalker、Xiaoling Hu、Tong），优先做。
+- 2026-12-15 补四：我担心导师看到的全是"水刊"、没有会议。Claude：综合大刊不是垃圾刊，硕士阶段有同行评审论文已高于多数申请人；顾虑在于"只有综合大刊 + 只有二次分析"。补法不是再多投期刊，而是 2027 年加一到两项不同类型的证据：自己采数据的会议短文（肌电 → IEEE EMBC；Shimon → HRI late-breaking / NIME）；音乐认知会议的报告（SMPC 等，摘要投稿）；Weinberg 的推荐信写明我独立做成的事。五篇新稿挑最好的两三篇投，不必全投。各会 2027 截稿日待查 ⚠️。
