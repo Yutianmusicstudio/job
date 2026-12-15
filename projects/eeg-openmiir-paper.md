@@ -87,3 +87,8 @@ NC 的解释；术语表；主文种子与小数下沉；Table 3 / 5 加一句"�
 
 ## 2026-12-03：备选期刊（中介会上提到）
 中介说 Frontiers、SAGE、Scientific Reports 是"水刊"、容易发。记为备选：若 Royal Society Open Science 拒稿，再考虑 Frontiers in Neuroscience / Human Neuroscience、Scientific Reports、*Music & Science*（SAGE）。在 RSOS 有结论前不另投。版面费未核实 ⚠️。
+
+## 2026-12-15：PLOS ONE / MDPI 这类期刊会不会被当成水刊（我问）
+- 结论（Claude，经检索）：PLOS ONE、RSOS、Scientific Reports 是正规的综合大刊，审稿只看方法是否成立、不看重要性，所以"不减分、加分有限"。MDPI 不是掠夺性期刊，但名声分化，要按具体刊和看的人判断。
+- 依据：芬兰 JUFO 自 2025 年起把 271 本 MDPI / Frontiers 期刊降到 0 级（后有部分恢复）✅；科睿唯安 2023 年把 MDPI 的 IJERPH 移出 Web of Science ✅；中科院预警名单 2020 年 65 本里 MDPI 占 22 本，2024 年名单含 MDPI 的 Cancers、Diagnostics、Journal of Clinical Medicine（引用操纵）✅；Brain Sciences、Sensors 未见于 2024、2025 名单（搜索摘要，未读原始 PDF ⚠️）。
+- 我的规则：预警名单上的不投；同等条件优先领域期刊（TNSRE、JNER、Journal of Neural Engineering、Music & Science、TISMIR）；不为加分有限的刊付两千美元级版面费；回国求职前查该刊的中科院分区和预警状态。
