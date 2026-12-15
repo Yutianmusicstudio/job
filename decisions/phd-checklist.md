@@ -89,3 +89,4 @@
   4. 工科导师看会议：加一条会议线，肌电 / 脑电工程投 IEEE EMBC（每年，通常春季截稿 ⚠️）。
   5. 一稿一投：OpenMIIR 在 RSOS 有结论前不动；实验室那篇的去向问 Weinberg。
 - 稿件对应（草案）：OpenMIIR 若被 RSOS 拒 → Scientific Reports 或 Frontiers in Neuroscience；肌电握力 → EMBC 短文，完整版投 Frontiers in Neurorobotics 或 Scientific Reports；音乐想象 / 表演相关的心理学研究 → Music & Science。
+- 2026-12-15 补：已有两篇在外审——Scientific Reports 一篇（哪一篇待确认）、TISMIR 一篇。按常见周期，2027 年上半年应有第一轮意见；"递交前至少一篇录用"这一条大概率能在 2027 年内达成，前提是修改及时。简历写法：under review at Scientific Reports / TISMIR。
