@@ -92,3 +92,6 @@
 - 2026-12-15 补：已有两篇在外审——Scientific Reports 一篇（哪一篇待确认）、TISMIR 一篇。按常见周期，2027 年上半年应有第一轮意见；"递交前至少一篇录用"这一条大概率能在 2027 年内达成，前提是修改及时。简历写法：under review at Scientific Reports / TISMIR。
 - 2026-12-15 补：我说还有四到五篇新稿，准备投 PLOS ONE、Scientific Reports、Frontiers。Claude 的意见（未定）：每篇都要面试时讲得清；五篇版面费合计约一到一万五千美元（单价未核 ⚠️）；与春季四件事抢时间；题目分散会冲淡"非侵入式人机接口 + 验证方法"的主线。建议先按主线挑两篇做透，其余转预印本或会议短文。待我给出稿件清单（题目、数据来源、我的角色、合作者）再逐篇定去向。RSOS 状态仍待确认。
 - 2026-12-15 补二：我说五篇都是神经科学 + 音乐。Claude：主题集中，第 4 条顾虑基本解除；对 Teng、Overath、Liu Yan、Ouyang 一类导师是加分，对工科口径的 Tong、Rosa Chan、Xiaoling Hu 仍要靠肌电项目补。新顾虑：若几篇用同一数据集（如 OpenMIIR），要避免被看成切片发表，并与 Scientific Reports 在审稿划清界限。待补：每篇的数据来源。
+- 2026-12-15 补三：我说五篇用的是不同数据集，都是在别人已发表论文的数据上做二次分析，例如小提琴、钢琴外骨骼。切片发表的顾虑解除。
+  - 钢琴外骨骼那份数据应是 Furuya 等，*Surmounting the ceiling effect of motor expertise by novel sensory experience with a hand exoskeleton*，Science Robotics 2025（索尼计算机科学实验室 / NeuroPiano），数据在 Dryad（doi:10.5061/dryad.70rxwdc6h：击键数据、手指运动学张量分解，MATLAB 脚本）✅。是否就是我用的那份，待我确认。
+  - Claude 建议：(1) 每份数据核对许可（Dryad 一般为 CC0 ⚠️；"索取可得"的要书面许可）；(2) 论文里写明原研究的伦理批件，并问 GT IRB 是否需要"非人类受试者研究"认定 ⚠️；(3) 投稿前给原作者写信，说明问题、请其指正——防撞车、可能变成合作者或人脉；(4) 五篇都是二次分析，导师会问"你自己采过数据吗"，答案靠 Shimon 观众脑电和肌电项目，二者优先级不能被挤掉；(5) 钢琴外骨骼一篇最能连接音乐、运动控制和机器人（Weinberg 的 Skywalker、Xiaoling Hu、Tong），优先做。
