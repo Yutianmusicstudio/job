@@ -92,3 +92,10 @@ NC 的解释；术语表；主文种子与小数下沉；Table 3 / 5 加一句"�
 - 结论（Claude，经检索）：PLOS ONE、RSOS、Scientific Reports 是正规的综合大刊，审稿只看方法是否成立、不看重要性，所以"不减分、加分有限"。MDPI 不是掠夺性期刊，但名声分化，要按具体刊和看的人判断。
 - 依据：芬兰 JUFO 自 2025 年起把 271 本 MDPI / Frontiers 期刊降到 0 级（后有部分恢复）✅；科睿唯安 2023 年把 MDPI 的 IJERPH 移出 Web of Science ✅；中科院预警名单 2020 年 65 本里 MDPI 占 22 本，2024 年名单含 MDPI 的 Cancers、Diagnostics、Journal of Clinical Medicine（引用操纵）✅；Brain Sciences、Sensors 未见于 2024、2025 名单（搜索摘要，未读原始 PDF ⚠️）。
 - 我的规则：预警名单上的不投；同等条件优先领域期刊（TNSRE、JNER、Journal of Neural Engineering、Music & Science、TISMIR）；不为加分有限的刊付两千美元级版面费；回国求职前查该刊的中科院分区和预警状态。
+
+## 2026-12-15：现投 Scientific Reports，外审中
+- 我确认：Scientific Reports 在外审的就是这篇。投稿日期、送审日期待补。
+- 投稿史更新：Brain Sciences 拒 → PLOS ONE 编辑拒 → PeerJ 范围拒（2026-11-10）→ RSOS（编辑审查）→ **Scientific Reports（外审中）**。RSOS 是被拒还是我撤稿，待我确认；若仍在 RSOS 系统里，必须先撤，否则构成一稿多投。
+- 版面费：Scientific Reports 收费（金额未核 ⚠️）。录用前查清谁付：通讯作者陈老师所在的广东工业大学，或 GT 图书馆，是否有施普林格·自然的开放获取协议 ⚠️。
+- 适配：Scientific Reports 只审方法是否成立、接受验证类和阴性结果，和这篇"配对试次分组导致结论变化"的方法论文合拍。
+- 若本稿早于 2026-12-03 送审，`projects/tismir-sonata-llm.md` 里"第一篇进入同行评审"一句不成立。
