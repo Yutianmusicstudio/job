@@ -91,3 +91,4 @@
 - 稿件对应（草案）：OpenMIIR 若被 RSOS 拒 → Scientific Reports 或 Frontiers in Neuroscience；肌电握力 → EMBC 短文，完整版投 Frontiers in Neurorobotics 或 Scientific Reports；音乐想象 / 表演相关的心理学研究 → Music & Science。
 - 2026-12-15 补：已有两篇在外审——Scientific Reports 一篇（哪一篇待确认）、TISMIR 一篇。按常见周期，2027 年上半年应有第一轮意见；"递交前至少一篇录用"这一条大概率能在 2027 年内达成，前提是修改及时。简历写法：under review at Scientific Reports / TISMIR。
 - 2026-12-15 补：我说还有四到五篇新稿，准备投 PLOS ONE、Scientific Reports、Frontiers。Claude 的意见（未定）：每篇都要面试时讲得清；五篇版面费合计约一到一万五千美元（单价未核 ⚠️）；与春季四件事抢时间；题目分散会冲淡"非侵入式人机接口 + 验证方法"的主线。建议先按主线挑两篇做透，其余转预印本或会议短文。待我给出稿件清单（题目、数据来源、我的角色、合作者）再逐篇定去向。RSOS 状态仍待确认。
+- 2026-12-15 补二：我说五篇都是神经科学 + 音乐。Claude：主题集中，第 4 条顾虑基本解除；对 Teng、Overath、Liu Yan、Ouyang 一类导师是加分，对工科口径的 Tong、Rosa Chan、Xiaoling Hu 仍要靠肌电项目补。新顾虑：若几篇用同一数据集（如 OpenMIIR），要避免被看成切片发表，并与 Scientific Reports 在审稿划清界限。待补：每篇的数据来源。
