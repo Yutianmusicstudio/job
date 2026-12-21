@@ -99,3 +99,7 @@ NC 的解释；术语表；主文种子与小数下沉；Table 3 / 5 加一句"�
 - 版面费：Scientific Reports 收费（金额未核 ⚠️）。录用前查清谁付：通讯作者陈老师所在的广东工业大学，或 GT 图书馆，是否有施普林格·自然的开放获取协议 ⚠️。
 - 适配：Scientific Reports 只审方法是否成立、接受验证类和阴性结果，和这篇"配对试次分组导致结论变化"的方法论文合拍。
 - 若本稿早于 2026-12-03 送审，`projects/tismir-sonata-llm.md` 里"第一篇进入同行评审"一句不成立。
+
+## 2026-12-21 更正（我说）
+- **RSOS 从未投稿。** 之前"已转投 RSOS、编辑审查中"的记录不对；PeerJ 范围拒之后直接投了 Scientific Reports，现外审中。一稿多投的顾虑解除。
+- 中介 CV 初稿里写的 "under review at Royal Society Open Science" 是错的，应为 Scientific Reports。
