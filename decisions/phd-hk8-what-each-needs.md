@@ -24,3 +24,61 @@
 - Shimon 观众脑电研究：Liu Yan、Hoorn、Teng。
 - 机器学习课 + 自己训练模型的代码：Liu Yan、Rosa Chan、Ouyang、Tong、Braud。
 → 2027 春定的四件事正好覆盖八位，不需要为某一位单独加项目。
+
+# 香港启动（2026-12-22，我定：美国先不管，香港先开始）
+
+> 论文信息来自 OpenAlex 记录与摘要（2026-12-22），**只读了摘要，没读全文**。"可问"是我读完全文后要自己核实再用的问题。
+> 名单按 12-22 建议：主 7 + 备选 Hoorn、Yiwen Wang、陈世雄。
+
+## 论文核实后的三处改动
+1. **Rosa Chan 提到第一批。** 之前"近作未核实"已解决 ✅：她组里同时做脑电和肌电，而且常用公开数据集做分析，和我做二次分析的路子最像。电机系看定量背景这条风险不变。
+2. **Braud 排到最后。** 2025 年以来的记录里没见到肌电识别 / 控制，主要是 XR、三维重建、大模型叙事；和肌肉有关的是**电刺激**（EMSTouch、vNeck、一篇综述），方向相反。做肌电的学生已毕业。
+3. **Liu Yan 的脑电线要问。** 2024 年以来只查到两篇音乐的（数据库可能不全），没查到新的脑电论文；上一轮启事里有脑电课题。
+
+## 顺序与各读两篇
+### 第一批（2027-02 下旬至 3 月发信）
+**Xiangbin Teng**
+- Segmenting and Predicting Musical Phrase Structure…，J Neurosci 2024，[doi](https://doi.org/10.1523/jneurosci.1331-23.2024)：29 人听巴赫众赞歌的脑电，约 0.1 Hz 的功率调制跟踪乐句。
+- Neural and Behavioral Tracking of Musical Phrases Occurs Without Temporal Regularity，EJN 2026，[doi](https://doi.org/10.1111/ejn.70481)。
+- 接点：我的 TISMIR 稿问大模型怎么划曲式边界，他问大脑怎么划乐句边界。可问：想象音乐时还有没有乐句跟踪？
+
+**Rosa Chan**
+- TCPL: few-shot cross-subject motor imagery EEG decoding，Frontiers in Neuroscience 2025，[doi](https://doi.org/10.3389/fnins.2025.1689286)：三个公开数据集，跨被试少样本。
+- Dynamic Graph Transformer-Convolutional Network for Multi-Channel EMG Gesture Recognition，EMBC 2025，[doi](https://doi.org/10.1109/embc58623.2025.11253459)：公开肌电数据，准确率 97.24%。
+- 接点：OpenMIIR 的分折方法 + 肌电握力的跨天验证。可问：换一天、换一次佩戴后还剩多少？
+- 另：Aging amplifies sex differences…，NeuroImage 2025，五个公开静息态数据集的再分析。
+
+**Liu Yan**
+- CompLex: Music Theory Lexicon Constructed by Autonomous Agents…，IJCAI 2025，[doi](https://doi.org/10.24963/ijcai.2025/825)。
+- Who Decides How Knowing Becomes Doing?…，arXiv 2025，[arXiv](https://arxiv.org/pdf/2509.10331)：180 名音乐从业者。
+- 接点：TISMIR 稿（大模型的音乐知识哪来的）、智能体开发经验。可问：脑电课题现在还招不招。
+
+### 第二批（有肌电数据之后，约 2027-04）
+**Xiaoling Hu**
+- EMG-Driven Electro-vibro-feedback… Wrist/Hand Rehabilitation，Cyborg and Bionic Systems 2026，[doi](https://doi.org/10.34133/cbsystems.0507)：肌电驱动软体机器人，15 名慢性中风患者，20 次训练。
+- Guided corticomuscular neuroplasticity…，JNER 2026，[doi](https://doi.org/10.1186/s12984-026-01915-w)。
+- 接点：握力连续估计可作驱动信号；弹琴作为手部训练任务。
+
+**Raymond Tong**
+- A Portable Soft Robotic Glove with Fully Functional Thumb Assistance…，Advanced Science 2026，[doi](https://doi.org/10.1002/advs.76275)：软体手套，按需辅助，3 名患者。
+- Uncovering low-dimensional manifolds… EEG-based BCI study，TNSRE 2025。
+- 接点：握力 / 意图估计给手套做控制输入。注意：他组很大，近作以软体机器人和医学影像为主，脑电只是一部分。
+
+**Guang Ouyang**
+- Handwriting Imagery EEG Classification based on CNN，arXiv 2025，[arXiv](https://arxiv.org/pdf/2509.03111)：5 人想象手写 26 个字母，准确率最高约 20%（随机 3.85%）。
+- Protocol for semi-automatic EEG preprocessing，STAR Protocols 2025，[doi](https://doi.org/10.1016/j.xpro.2025.103682)：可以照着在 OpenMIIR 上练一遍。
+- 接点：想象任务的解码 + 分折验证。
+
+### 最后
+**Tristan Braud**：A Comprehensive Survey of Electrical Stimulation Haptic Feedback in HCI，arXiv 2025，[arXiv](https://arxiv.org/pdf/2504.21477)；EMSTouch，2026，[doi](https://doi.org/10.1145/3803784.3807544)。发信前先确认还做不做肌电。
+
+## 时间线
+- 现在至 2027-01 中：读第一批三人的首篇（每人先读一篇），每篇写三句：问了什么、怎么做的、我能接什么。寒假同时做肌电。
+- 2027-01 底：写三封信的初稿。
+- 2027-02 下旬至 03：发第一批。前提：能闭卷讲清 OpenMIIR 稿。
+- 2027-04：带肌电数字发第二批。
+- 2027-06 至 09：逐个查 2028 招生；雅思 / 托福在此之前考完（科大按字面需要）。
+- 2027-09 至 12-01：HKPFS 与学校申请（按往年推 ⚠️）。
+
+## 顺带：这些导师自己也发综合刊
+Teng 发 PLOS ONE（2024、2026）；Ouyang 发 Scientific Reports（2026）；Rosa Chan 发 Frontiers in Neuroscience（2025）、Sensors（2026）；Tong 发 Sensors、Machines（2025）。→ "导师看不上这些刊"的担心对这几位基本不成立。
