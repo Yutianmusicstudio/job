@@ -9,6 +9,9 @@
 ## 一、先问 Weinberg（一句话，Teams 或当面）
 Spring 7100 GW 在 OSCAR 里排在周一三 14:00–14:50，我们组实际会用这个时段吗？我想在同一时段上 PSYC 6018 研究设计（给 Shimon 观众 EEG 研究用），如果组里不占这个时间，系里能否给我开时间冲突的 override？
 
+英文版（12-22 加，直接发 Gil）：
+> Hi Gil, a quick question about spring. OSCAR lists MUSI 7100 GW on Mon/Wed, 2:00–2:50 pm. Does the lab actually meet at that time? I would like to take PSYC 6018 (Principles of Research Design), Mon/Wed 2:00–3:15 pm, to help me design the Shimon audience EEG study. If the lab doesn't need that slot, are you OK with me asking Erin for a time conflict override? Thanks!
+
 ## 二、Weinberg 同意后发 Erin（GT 邮箱）
 To: erin.jackson@music.gatech.edu
 Subject: Time conflict override – PSYC 6018 A and MUSI 7100 GW (CRN 34205), Spring 2027 – Yutian Wang, GTID 904306062
