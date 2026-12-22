@@ -1,4 +1,6 @@
-# ~~时间冲突 override（PSYC 6018 A vs MUSI 7100 GW）~~（12-05 作废：不修 6018）
+# 时间冲突 override（PSYC 6018 A vs MUSI 7100 GW）（12-22 重新启用；12-05 曾作废）
+
+**必须先有 Gil 的明确同意再发 Erin**：信里写了 "Dr. Weinberg has confirmed the lab does not meet at that time"，没确认就不能这么写。
 
 12-05 更新：钟点已核 = **周一三 14:00–15:15**（GT Scheduler 11-04 版），只和 7100 GW（14:00–14:50）重叠，不碰 6203 → 条件满足，可以发。CRN 已填 33290。我说 7100 时间是占位，若已和 Gil 确认过，第一步可跳过。
 
