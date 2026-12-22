@@ -854,3 +854,11 @@ GT **没有**研究生级 BCI / EEG 课；唯一 EEG 课是本科 NEUR 3832 EEG 
   - 18 仍等于 11-16 说过"超出可承受范围"的那个组合，所以保留兜底：开学第一周扛不住，先退 6018（可自学），7641 不动。
   - 分支：7641 抢不到 → 上候补 + ECE 6254 备选，6018 照上；6018 办不成（Gil 不同意 / 先修拦住）→ 留 8805 B 或只上 7641，到时再定。
   - 关键一步是 Gil：英文消息已写进 drafts/2026-11-16-email-time-conflict-6018.md。
+
+## 12-22 Bursar hold：账户有欠款
+- OSCAR 截图 ✅：Bursar Financial hold，原因 **Account Balance Due**，自 2026-12-17；影响注册、应收账款、在读证明（Enrollment Verification）。同屏另一条 "no Registration Time Ticket for the current time" = Phase I 已关、Phase II 时段未发，不是故障。
+- 最可能的原因：**秋季药房 $5.56 未付**（11-28 epay 截图里秋季唯一没付的一项）⚠️ 推断，以 epay 当前余额为准，也可能有新账单或滞纳金。
+- 不像是春季学费：春季缴费截止是 **2027-01-19（周二）16:00** ✅（Bursar 网站），还没到。
+- 处理：epay / BuzzPort 的 PayNow–Bursar → 看逾期项 → 只付逾期部分（上次用的是 Web Check）→ 隔一个工作日回 OSCAR 看 hold 还在不在 → 还在就找 Bursar：404-894-4618，bursar.ask@business.gatech.edu。解除要多久没查到 ⚠️。
+- Bursar 12-24 只开到中午 12 点 ✅，之后放假，复工日未核 ⚠️ → 12-24 中午前办完。Phase II 之前必须清掉，否则 8805 B / 6018 / 7641 都加不了。
+- 春季缴费：01-19 16:00 前付清，逾期可能**取消注册**，另有 $100 滞纳金 ✅；分期计划报名 01-04 至 01-19 ✅，但有往期欠款不能报。
