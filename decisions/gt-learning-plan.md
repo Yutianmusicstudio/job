@@ -297,3 +297,11 @@ GT **没有**研究生级 BCI / EEG 课；唯一 EEG 课是本科 NEUR 3832 EEG 
 - 春季新发现：BMED 7610 春季开（Stanley，周二四 12:30，27 座），与 7641 A 同时段，二选一；7641 已 Pending（CRN 23368），待 Submit。
 - 11-06 permit 现实：**CS 研究生课 permit 原则上只给计算机学院及其跨学科项目的研究生** ✅（CoC FAQ）；音乐系学生要走例外：直接邮件授课老师（7641 A：Max Roozbahani）请求 permit，附 GTID + CRN 23368 + 一句理由（7643 先修、EEG 解码研究）；不行就改 ISYE 6740（工业工程，对外系较松 ⚠️）。MUSI 6202 permit 走 Erin（Teams 规则：邮件 + GTID + CRN 35110）。Bursar：bursar.ask@business.gatech.edu，(404) 894-4618 ✅。GRA 春季大概率无 → 不堆学分。
 - 11-06 核实："跨学科可选外系课"是 MSMT 的规则，"给不给 permit"是 CS 的规则（只给 CoC 与关联跨学科项目，名单未公开 ⚠️）；两者不矛盾，决定权在 CS → 邮件授课老师 + cse-advisor@cc.gatech.edu。超修是否免费：学费表只有"12 or more"定额一栏，政策文字未找到 ⚠️ → 邮件 bursar.ask@business.gatech.edu。两封草稿：drafts/2026-11-06-permit-and-tuition-emails.md。
+
+## 2026-12-25：GT 有没有中科院心理所那种脑电培训班（我问）
+- 起因：我发来"脑电信号分析与特征提取培训班（2027 春季）"截图，2027-01-19 至 24，北京，线上视频 + 面授 + 上机；结业证书由心理所科技基础能力部认证。费用不在截图里 ⚠️。
+- **GT 没查到同类的短期集中培训班** ⚠️（检索未见 ≠ 一定没有）。最接近：本科 NEUR 3832 EEG Lab（2026 秋开；春季未核）；PSYC 6090 偏理论。Brain Products 的 "Foundations of EEG 2026" 在一处列表里挂在 CABI（GT / GSU 联合脑成像中心）名下，但活动页写的是线上，两处说法不一致 ⚠️。
+- **时间冲突**：GT 2027 春季 1 月 11 日开课（教务处，暂定）✅，培训班在第二周。
+- 建议：不专程去。课表可当自学大纲：预处理 → 时域 / 时频 → 统计 → 特征提取与机器学习，用 OpenMIIR 数据和 MNE 做；植入式与动物脑电跳过。
+- 替代：Steve Luck《Applied Event-Related Potential Data Analysis》第 2 版（2026，免费在线，新增多变量模式分析一章）✅；PURSUE 免费脑电课程与练习数据 ✅；Brain Products 线上 "Foundations of EEG" 2027-03-16 至 18（费用未公布）。
+- 动手戴电极帽：靠 Shimon 研究，或邮件 NEUR 3832 老师旁听。
